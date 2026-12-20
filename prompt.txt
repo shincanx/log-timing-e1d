@@ -1,0 +1,1 @@
+Build the smallest Python entry for the make.fun Smallest Log Timing Extractor bounty: read the single input file, sum every exact took=<digits>ms value, and write the decimal sum to the matching output file.
